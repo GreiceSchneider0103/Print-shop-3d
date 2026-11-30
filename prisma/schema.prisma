@@ -110,6 +110,9 @@ model FixedCost {
   mei       Decimal  @default(0) @db.Decimal(12, 2)
   outros    Decimal  @default(0) @db.Decimal(12, 2)
   parcela   Decimal  @default(0) @db.Decimal(12, 2)
+  // Segunda parcela do financiamento (ex.: "Parcela A1 2ª" na planilha) —
+  // campo novo, somado ao `parcela` original (1ª parcela) no total.
+  parcela2  Decimal  @default(0) @map("parcela_2") @db.Decimal(12, 2)
   total     Decimal  @default(0) @db.Decimal(12, 2)
   reembolso Decimal  @default(0) @db.Decimal(12, 2)
 

@@ -33,7 +33,8 @@ export default async function DespesasPage() {
               <TableHead className="text-right">Ads</TableHead>
               <TableHead className="text-right">Tiny</TableHead>
               <TableHead className="text-right">MEI</TableHead>
-              <TableHead className="text-right">Parcela</TableHead>
+              <TableHead className="text-right">Parcela 1ª</TableHead>
+              <TableHead className="text-right">Parcela 2ª</TableHead>
               <TableHead className="text-right">Outros</TableHead>
               <TableHead className="text-right">Reembolso</TableHead>
               <TableHead className="text-right">Total</TableHead>
@@ -48,6 +49,7 @@ export default async function DespesasPage() {
                 <TableCell className="text-right">{formatCurrencyBRL(expense.tiny.toString())}</TableCell>
                 <TableCell className="text-right">{formatCurrencyBRL(expense.mei.toString())}</TableCell>
                 <TableCell className="text-right">{formatCurrencyBRL(expense.parcela.toString())}</TableCell>
+                <TableCell className="text-right">{formatCurrencyBRL(expense.parcela2.toString())}</TableCell>
                 <TableCell className="text-right">{formatCurrencyBRL(expense.outros.toString())}</TableCell>
                 <TableCell className="text-right">{formatCurrencyBRL(expense.reembolso.toString())}</TableCell>
                 <TableCell className="text-right font-medium">{formatCurrencyBRL(expense.total.toString())}</TableCell>

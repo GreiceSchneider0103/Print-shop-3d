@@ -39,13 +39,23 @@ function Fields({ expense }: { expense?: FixedCost }) {
           <Input id="mei" name="mei" type="number" step="0.01" defaultValue={expense ? Number(expense.mei) : 0} />
         </div>
         <div className="flex flex-col gap-1.5">
-          <Label htmlFor="parcela">Parcela</Label>
+          <Label htmlFor="parcela">Parcela A1 (1ª)</Label>
           <Input
             id="parcela"
             name="parcela"
             type="number"
             step="0.01"
             defaultValue={expense ? Number(expense.parcela) : 0}
+          />
+        </div>
+        <div className="flex flex-col gap-1.5">
+          <Label htmlFor="parcela2">Parcela A1 (2ª)</Label>
+          <Input
+            id="parcela2"
+            name="parcela2"
+            type="number"
+            step="0.01"
+            defaultValue={expense ? Number(expense.parcela2) : 0}
           />
         </div>
         <div className="flex flex-col gap-1.5">
@@ -70,7 +80,7 @@ function Fields({ expense }: { expense?: FixedCost }) {
         </div>
       </div>
       <p className="text-muted-foreground text-xs">
-        O total é calculado automaticamente (Ads + Tiny + MEI + Outros + Parcela).
+        O total é calculado automaticamente (Ads + Tiny + MEI + Outros + Parcela 1ª + Parcela 2ª).
       </p>
     </>
   );
