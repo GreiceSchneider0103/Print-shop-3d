@@ -27,6 +27,7 @@ export async function saveExpense(formData: FormData) {
   const mei = num(formData, "mei");
   const outros = num(formData, "outros");
   const parcela = num(formData, "parcela");
+  const parcela2 = num(formData, "parcela2");
 
   const data = {
     mes: new Date(Date.UTC(ano, mes - 1, 1)),
@@ -35,7 +36,8 @@ export async function saveExpense(formData: FormData) {
     mei,
     outros,
     parcela,
-    total: ads + tiny + mei + outros + parcela,
+    parcela2,
+    total: ads + tiny + mei + outros + parcela + parcela2,
     reembolso: num(formData, "reembolso"),
   };
 
